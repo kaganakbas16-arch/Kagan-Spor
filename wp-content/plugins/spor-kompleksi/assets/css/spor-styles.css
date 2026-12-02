@@ -1,0 +1,2681 @@
+/* SPOR KOMPLEKSİ SİYAH / DARK THEME */
+:root {
+    --spor-primary: #d4af37;
+    --spor-primary-dark: #b48811;
+    --spor-secondary: #0f172a;
+    --spor-accent: #00e676;
+    --spor-dark: #000000;
+    --spor-bg-dark: #090d12;
+    --spor-card-bg: #131821;
+    --spor-border: #222b38;
+    --spor-text: #e2e8f0;
+    --spor-text-muted: #94a3b8;
+}
+
+/* SİYAH ARKA PLAN (BLACK SPORTS THEME) */
+body {
+    background-color: #080c10 !important;
+    background: #080c10 !important;
+    color: #e2e8f0 !important;
+}
+
+.content_box, 
+.background-img-skin, 
+.main-wrapper, 
+#skip_content,
+.main-wrapper.py-4.px-0 {
+    background: transparent !important;
+    color: #e2e8f0 !important;
+}
+
+/* Header & Menü Siyah Tasarım */
+.header-box, #header, .middle-header, .topbar {
+    background: #05080b !important;
+    border-bottom: 1px solid #1c2430 !important;
+}
+
+.topbar {
+    border-bottom: 1px solid #141b24 !important;
+}
+
+.topbar a, .topbar span {
+    color: #94a3b8 !important;
+}
+
+.site-title a {
+    color: #ffffff !important;
+}
+
+.primary-navigation ul li a {
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+.primary-navigation ul li.current-menu-item > a,
+.primary-navigation ul li a:hover {
+    color: #d4af37 !important;
+}
+
+/* Footer Siyah */
+footer, aside#sidebar-footer, .footer, .copyright-wrapper {
+    background: #040608 !important;
+    color: #94a3b8 !important;
+    border-top: 1px solid #1a222c !important;
+}
+
+.footer-block h3.widget-title {
+    color: #ffffff !important;
+}
+
+/* Başlıklar & Metinler */
+.spor-section {
+    color: #e2e8f0;
+}
+
+.spor-section-title {
+    color: #ffffff !important;
+}
+
+.spor-lead {
+    color: #94a3b8 !important;
+}
+
+/* Siyah / Koyu Kartlar */
+.spor-card,
+.spor-trainer-card,
+.spor-form-card,
+.spor-facility-card,
+.spor-price-card {
+    background: #121822 !important;
+    border: 1px solid #232d3d !important;
+    color: #e2e8f0 !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+}
+
+.spor-card h3, .spor-card h4, 
+.spor-trainer-name, 
+.spor-facility-content h4,
+.spor-price-card h4,
+.spor-price-val {
+    color: #ffffff !important;
+}
+
+.spor-card p, .spor-trainer-info p, .spor-facility-content p {
+    color: #94a3b8 !important;
+}
+
+.spor-card ul li, .spor-facility-content ul li {
+    color: #cbd5e1 !important;
+}
+
+.spor-price-features li {
+    border-bottom-color: #1e2736 !important;
+    color: #cbd5e1 !important;
+}
+
+/* Formlar Siyah Tema */
+.spor-form-control {
+    background: #18202c !important;
+    border: 1.5px solid #2a374a !important;
+    color: #ffffff !important;
+}
+
+.spor-form-control:focus {
+    border-color: #d4af37 !important;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.25) !important;
+}
+
+.spor-form-group label {
+    color: #cbd5e1 !important;
+}
+
+.spor-price-calculator {
+    background: #0d1219 !important;
+    border: 1px dashed #2a374a !important;
+}
+
+.spor-calc-row {
+    color: #cbd5e1 !important;
+}
+
+.spor-calc-total {
+    border-top-color: #2a374a !important;
+    color: #d4af37 !important;
+}
+
+/* Çizelge / Timetable Siyah */
+.spor-schedule-table-wrap {
+    background: #121822 !important;
+    border-color: #232d3d !important;
+}
+
+.spor-schedule-table th {
+    background: #090d13 !important;
+    border-color: #232d3d !important;
+}
+
+.spor-schedule-table td {
+    background: #0d1219 !important;
+    border-color: #1c2432 !important;
+    color: #cbd5e1 !important;
+}
+
+.spor-class-slot {
+    background: #182230 !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4) !important;
+}
+
+.spor-class-title {
+    color: #ffffff !important;
+}
+
+.spor-class-trainer {
+    color: #94a3b8 !important;
+}
+
+/* Sertifika Kutusu & Rozetler */
+.spor-cert-box {
+    background: #0e141c !important;
+    border-left-color: #d4af37 !important;
+    color: #cbd5e1 !important;
+}
+
+.spor-badge {
+    background: #1a2330 !important;
+    color: #94a3b8 !important;
+}
+
+.spor-cal-day {
+    background: #0e141c !important;
+    border-color: #222c3b !important;
+}
+
+.spor-cal-day-name {
+    color: #cbd5e1 !important;
+}
+
+.spor-cal-slot {
+    background: #162a3f !important;
+    color: #facc15 !important;
+}
+
+.spor-cal-slot:hover {
+    background: #0284c7 !important;
+    color: #ffffff !important;
+}
+
+.home .content_box > h1:first-child,
+.home h1.page-title,
+.home .entry-title {
+    display: none !important;
+}
+
+/* Genel Kapsayıcı ve Başlıklar */
+.spor-section {
+    padding: 40px 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--spor-text);
+}
+
+.spor-title-badge {
+    display: inline-block;
+    padding: 6px 16px;
+    background: rgba(212, 175, 55, 0.12);
+    color: var(--spor-primary);
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-radius: 50px;
+    margin-bottom: 12px;
+}
+
+.spor-section-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--spor-dark);
+    margin-bottom: 15px;
+    line-height: 1.25;
+}
+
+.spor-lead {
+    font-size: 1.15rem;
+    color: var(--spor-text-muted);
+    max-width: 750px;
+    margin: 0 auto 35px;
+    line-height: 1.6;
+}
+
+/* Kart Tasarımları */
+.spor-card {
+    background: #fff;
+    border-radius: 16px;
+    border: 1px solid var(--spor-border);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.spor-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(212, 175, 55, 0.15);
+}
+
+.spor-card-img-wrap {
+    position: relative;
+    overflow: hidden;
+    height: 230px;
+}
+
+.spor-card-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.spor-card:hover .spor-card-img-wrap img {
+    transform: scale(1.05);
+}
+
+.spor-card-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: var(--spor-primary);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.spor-card-body {
+    padding: 24px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Butonlar */
+.btn-spor-primary {
+    background: linear-gradient(135deg, #d4af37 0%, #eab308 100%);
+    color: #0f172a !important;
+    border: 1px solid #b48811;
+    padding: 10px 22px;
+    border-radius: 10px;
+    font-weight: 800;
+    text-decoration: none !important;
+    display: inline-block;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 14px rgba(212, 175, 55, 0.35);
+    cursor: pointer;
+}
+
+.btn-spor-primary:hover {
+    background: linear-gradient(135deg, #b48811 0%, #926c0a 100%);
+    color: #fff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(230, 74, 25, 0.35);
+}
+
+.btn-spor-outline {
+    background: transparent;
+    color: var(--spor-primary) !important;
+    font-weight: 700;
+    border: 2px solid var(--spor-primary);
+    padding: 10px 24px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-spor-outline:hover {
+    background: var(--spor-primary);
+    color: #fff !important;
+}
+
+/* Antrenör Profilleri */
+.spor-trainer-card {
+    background: #fff;
+    border-radius: 16px;
+    border: 1px solid var(--spor-border);
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    transition: all 0.3s ease;
+}
+
+.spor-trainer-header {
+    position: relative;
+    height: 280px;
+    overflow: hidden;
+    background: #23272d;
+}
+
+.spor-trainer-header img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.spor-trainer-info {
+    padding: 24px;
+}
+
+.spor-trainer-name {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--spor-dark);
+    margin-bottom: 4px;
+}
+
+.spor-trainer-title {
+    color: var(--spor-primary);
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+}
+
+.spor-badge-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.spor-badge {
+    background: #f1f5f9;
+    color: #475569;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.spor-cert-box {
+    background: #f8fafc;
+    border-left: 3px solid var(--spor-primary);
+    padding: 10px 14px;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 16px;
+    font-size: 0.85rem;
+}
+
+.spor-cert-box ul {
+    margin: 5px 0 0 16px;
+    padding: 0;
+}
+
+/* Fiyatlandırma Tabloları */
+.spor-price-card {
+    background: #fff;
+    border-radius: 16px;
+    border: 2px solid var(--spor-border);
+    padding: 32px 24px;
+    text-align: center;
+    position: relative;
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.spor-price-card.featured {
+    border-color: var(--spor-primary);
+    box-shadow: 0 12px 30px rgba(212, 175, 55, 0.18);
+    transform: scale(1.03);
+}
+
+.spor-featured-badge {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--spor-primary);
+    color: #fff;
+    padding: 4px 16px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.spor-price-val {
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: var(--spor-dark);
+    margin: 15px 0 5px;
+}
+
+.spor-price-val span {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--spor-text-muted);
+}
+
+.spor-price-features {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+    text-align: left;
+}
+
+.spor-price-features li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #edf2f7;
+    font-size: 0.95rem;
+    color: #4a5568;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.spor-price-features li i {
+    color: #10b981;
+    font-size: 1rem;
+}
+
+/* Ders Programı Çizelgesi (Timetable) */
+.spor-schedule-table-wrap {
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 16px;
+    border: 1px solid var(--spor-border);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    margin-top: 25px;
+}
+
+.spor-schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+}
+
+.spor-schedule-table th {
+    background: #1e293b;
+    color: #fff;
+    padding: 16px 12px;
+    font-weight: 700;
+    text-align: center;
+    border-right: 1px solid #334155;
+}
+
+.spor-schedule-table td {
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    vertical-align: top;
+    height: 90px;
+    background: #fafafa;
+}
+
+.spor-class-slot {
+    background: #fff;
+    border-left: 4px solid var(--spor-primary);
+    padding: 8px 10px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    margin-bottom: 6px;
+    font-size: 0.85rem;
+}
+
+.spor-class-slot.crossfit { border-left-color: #ef4444; }
+.spor-class-slot.pilates { border-left-color: #8b5cf6; }
+.spor-class-slot.spinning { border-left-color: #f59e0b; }
+.spor-class-slot.yoga { border-left-color: #10b981; }
+.spor-class-slot.hiit { border-left-color: #ec4899; }
+
+.spor-class-title {
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.spor-class-trainer {
+    color: #64748b;
+    font-size: 0.75rem;
+}
+
+/* Saha ve Salon Kiralama */
+.spor-court-card {
+    background: #fff;
+    border-radius: 16px;
+    border: 1px solid var(--spor-border);
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    margin-bottom: 30px;
+}
+
+.spor-referee-banner {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: #fff;
+    border-radius: 16px;
+    padding: 30px;
+    margin: 30px 0;
+    position: relative;
+    border-left: 6px solid #eab308;
+}
+
+.spor-referee-banner h3 {
+    color: #ffffff !important;
+}
+
+.spor-referee-badge {
+    background: #eab308;
+    color: #000;
+    font-weight: 800;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+/* Rezervasyon ve Form Stilleri */
+.spor-form-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 32px;
+    border: 1px solid var(--spor-border);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.spor-form-group {
+    margin-bottom: 18px;
+}
+
+.spor-form-group label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    display: block;
+    color: #334155;
+}
+
+.spor-form-control {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.spor-form-control:focus {
+    border-color: var(--spor-primary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+}
+
+.spor-price-calculator {
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px dashed #cbd5e1;
+    margin: 20px 0;
+}
+
+.spor-calc-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    font-size: 0.95rem;
+}
+
+.spor-calc-total {
+    border-top: 2px solid #cbd5e1;
+    margin-top: 8px;
+    padding-top: 8px;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--spor-primary);
+}
+
+/* Tesis Olanakları Grid */
+.spor-facility-card {
+    background: #fff;
+    border-radius: 16px;
+    border: 1px solid var(--spor-border);
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+}
+
+.spor-facility-img {
+    height: 220px;
+    overflow: hidden;
+}
+
+.spor-facility-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.spor-facility-content {
+    padding: 22px;
+}
+
+/* =========================================================================
+   ERİŞİLEBİLİRLİK PANELİ (ACCESSIBILITY COMPACT SUITE)
+   ========================================================================= */
+
+/* 1. Yüzen Tetikleyici Dairesel Buton (Floating Action Button) */
+.spor-a11y-fab,
+.spor-a11y-trigger {
+    position: fixed !important;
+    bottom: 25px !important;
+    right: 25px !important;
+    z-index: 999999 !important;
+    width: 52px !important;
+    height: 52px !important;
+    min-width: 52px !important;
+    min-height: 52px !important;
+    max-width: 52px !important;
+    max-height: 52px !important;
+    border-radius: 50% !important;
+    background: linear-gradient(135deg, #b48811 0%, #d4af37 100%) !important;
+    color: #ffffff !important;
+    border: 2.5px solid #ffffff !important;
+    box-shadow: 0 8px 24px rgba(212, 175, 55, 0.45), 0 2px 6px rgba(0,0,0,0.15) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    cursor: pointer !important;
+    transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease !important;
+    outline: none !important;
+    user-select: none !important;
+}
+
+.spor-a11y-fab:hover,
+.spor-a11y-trigger:hover {
+    transform: scale(1.08) translateY(-2px) !important;
+    box-shadow: 0 12px 30px rgba(212, 175, 55, 0.6), 0 4px 10px rgba(0,0,0,0.2) !important;
+}
+
+.spor-a11y-fab:active,
+.spor-a11y-trigger:active {
+    transform: scale(0.95) !important;
+}
+
+.spor-a11y-fab-icon {
+    width: 26px !important;
+    height: 26px !important;
+    display: block !important;
+    color: #ffffff !important;
+    fill: currentColor !important;
+}
+
+.spor-a11y-active-badge {
+    position: absolute !important;
+    top: -4px !important;
+    right: -4px !important;
+    background: #10b981 !important;
+    color: #ffffff !important;
+    font-size: 0.68rem !important;
+    font-weight: 800 !important;
+    border-radius: 10px !important;
+    min-width: 18px !important;
+    height: 18px !important;
+    padding: 0 4px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border: 2px solid #ffffff !important;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.25) !important;
+}
+
+/* 2. Erişilebilirlik Paneli (Kompakt Kart Tasarımı - Ekranı Kaplamaz) */
+.spor-a11y-panel.spor-a11y-card,
+.spor-a11y-panel,
+.spor-a11y-card {
+    position: fixed !important;
+    bottom: 90px !important;
+    right: 25px !important;
+    width: 320px !important;
+    max-width: calc(100vw - 32px) !important;
+    max-height: 490px !important;
+    background: #ffffff !important;
+    border-radius: 20px !important;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.28), 0 0 0 1px rgba(0, 0, 0, 0.06) !important;
+    border: 1px solid #e2e8f0 !important;
+    z-index: 999999 !important;
+    display: none !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    box-sizing: border-box !important;
+}
+
+.spor-a11y-panel.active,
+.spor-a11y-card.active {
+    display: flex !important;
+    animation: a11yCardFadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+@keyframes a11yCardFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.spor-a11y-card-header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 16px 18px 12px 18px !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+    background: #ffffff !important;
+}
+
+.spor-a11y-card-title {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+.spor-a11y-card-icon {
+    width: 28px !important;
+    height: 28px !important;
+    background: #d4af37 !important;
+    color: #ffffff !important;
+    border-radius: 8px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 16px !important;
+    box-shadow: 0 2px 6px rgba(212, 175, 55, 0.3) !important;
+}
+
+.spor-a11y-card-title h4 {
+    margin: 0 !important;
+    font-size: 0.92rem !important;
+    font-weight: 800 !important;
+    color: #0f172a !important;
+    letter-spacing: 0.4px !important;
+}
+
+.spor-a11y-card-close {
+    background: none !important;
+    border: none !important;
+    font-size: 1.4rem !important;
+    color: #94a3b8 !important;
+    cursor: pointer !important;
+    padding: 0 4px !important;
+    line-height: 1 !important;
+    transition: color 0.2s ease !important;
+}
+
+.spor-a11y-card-close:hover {
+    color: #ef4444 !important;
+}
+
+.spor-a11y-card-body {
+    padding: 12px 16px 16px 16px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    background: #ffffff !important;
+}
+
+/* Sesli Okuyucu / Ekran Okuyucu Butonu */
+.spor-a11y-tts-card-btn {
+    width: 100% !important;
+    background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%) !important;
+    border: 1.5px solid #86efac !important;
+    border-radius: 12px !important;
+    padding: 8px 12px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    outline: none !important;
+    text-align: left !important;
+    user-select: none !important;
+    box-shadow: 0 2px 6px rgba(16, 185, 129, 0.08) !important;
+}
+
+.spor-a11y-tts-card-btn:hover {
+    background: linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%) !important;
+    border-color: #22c55e !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 10px rgba(16, 185, 129, 0.16) !important;
+}
+
+.spor-a11y-tts-card-btn.active {
+    background: linear-gradient(135deg, #059669 0%, #047857 100%) !important;
+    border-color: #047857 !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(5, 150, 105, 0.35) !important;
+}
+
+.spor-tts-left {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+}
+
+.spor-tts-icon {
+    font-size: 1.35rem !important;
+    line-height: 1 !important;
+}
+
+.spor-tts-details {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1px !important;
+}
+
+.spor-tts-title {
+    font-size: 0.8rem !important;
+    font-weight: 800 !important;
+    color: #065f46 !important;
+    line-height: 1.2 !important;
+}
+
+.spor-a11y-tts-card-btn.active .spor-tts-title {
+    color: #ffffff !important;
+}
+
+.spor-tts-sub {
+    font-size: 0.67rem !important;
+    color: #047857 !important;
+    line-height: 1.2 !important;
+}
+
+.spor-a11y-tts-card-btn.active .spor-tts-sub {
+    color: #d1fae5 !important;
+}
+
+.spor-tts-badge {
+    background: #059669 !important;
+    color: #ffffff !important;
+    font-size: 0.68rem !important;
+    font-weight: 800 !important;
+    padding: 3px 8px !important;
+    border-radius: 20px !important;
+    letter-spacing: 0.3px !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+}
+
+.spor-a11y-tts-card-btn.active .spor-tts-badge {
+    background: #ffffff !important;
+    color: #dc2626 !important;
+    font-weight: 900 !important;
+}
+
+.spor-a11y-card-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 8px !important;
+}
+
+.spor-a11y-grid-btn {
+    background: #f8fafc !important;
+    border: 1.5px solid #e2e8f0 !important;
+    border-radius: 10px !important;
+    padding: 8px 6px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 4px !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    outline: none !important;
+    text-decoration: none !important;
+    user-select: none !important;
+    min-height: 50px !important;
+}
+
+.spor-a11y-grid-btn:hover {
+    background: #eff6ff !important;
+    border-color: #93c5fd !important;
+    transform: translateY(-1px) !important;
+}
+
+.spor-a11y-grid-btn.active {
+    background: #eff6ff !important;
+    border-color: #d4af37 !important;
+    box-shadow: 0 0 0 1.5px #d4af37 !important;
+}
+
+.spor-a11y-grid-icon-text {
+    font-size: 1.15rem !important;
+    font-weight: 800 !important;
+    color: #0f172a !important;
+    line-height: 1 !important;
+}
+
+.spor-a11y-grid-icon {
+    font-size: 1.15rem !important;
+    line-height: 1 !important;
+}
+
+.spor-a11y-grid-badge {
+    background: #d4af37 !important;
+    color: #ffffff !important;
+    font-size: 0.68rem !important;
+    font-weight: 800 !important;
+    padding: 2px 5px !important;
+    border-radius: 4px !important;
+    line-height: 1 !important;
+}
+
+.spor-a11y-grid-label {
+    font-size: 0.72rem !important;
+    font-weight: 700 !important;
+    color: #1e293b !important;
+    text-align: center !important;
+    line-height: 1.15 !important;
+}
+
+.spor-a11y-grid-btn.active .spor-a11y-grid-label {
+    color: #b48811 !important;
+    font-weight: 800 !important;
+}
+
+.spor-a11y-card-reset {
+    width: 100% !important;
+    padding: 10px !important;
+    background: #fff5f5 !important;
+    border: 1.5px solid #fed7d7 !important;
+    border-radius: 12px !important;
+    color: #e53e3e !important;
+    font-size: 0.82rem !important;
+    font-weight: 800 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    outline: none !important;
+}
+
+.spor-a11y-card-reset:hover {
+    background: #fee2e2 !important;
+    border-color: #fca5a5 !important;
+    color: #c53030 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* YÜKSEK KONTRAST MODU */
+body.spor-high-contrast {
+    background-color: #000000 !important;
+    color: #ffff00 !important;
+}
+
+body.spor-high-contrast * {
+    background-color: #000000 !important;
+    color: #ffff00 !important;
+    border-color: #ffff00 !important;
+}
+
+body.spor-high-contrast a {
+    color: #00ffff !important;
+    text-decoration: underline !important;
+}
+
+body.spor-high-contrast .btn-spor-primary, 
+body.spor-high-contrast button {
+    background: #ffff00 !important;
+    color: #000000 !important;
+    font-weight: 900 !important;
+}
+
+/* GRİ TONLAMA MODU */
+body.spor-grayscale {
+    filter: grayscale(100%) !important;
+}
+
+/* OKUNABİLİR YAZI TİPİ MODU */
+body.spor-readable-font, 
+body.spor-readable-font * {
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif !important;
+    letter-spacing: 0.04em !important;
+    word-spacing: 0.08em !important;
+    line-height: 1.7 !important;
+}
+
+/* BAĞLANTILARI VURGULA MODU */
+body.spor-highlight-links a {
+    background-color: #fef08a !important;
+    color: #854d0e !important;
+    text-decoration: underline 3px #ca8a04 !important;
+    font-weight: bold !important;
+    padding: 0 4px !important;
+    border-radius: 3px !important;
+}
+
+/* BÜYÜTÜLMÜŞ YAZI TİPİ MODU */
+body.spor-font-large {
+    font-size: 120% !important;
+}
+
+body.spor-font-xlarge {
+    font-size: 135% !important;
+}
+
+/* Envato & GitHub Kutusu */
+.spor-envato-git-card {
+    background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+    color: #fff;
+    border-radius: 16px;
+    padding: 35px;
+    border: 1px solid #30363d;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.spor-git-link {
+    background: #238636;
+    color: #fff !important;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-right: 12px;
+}
+
+.spor-git-link:hover {
+    background: #2ea043;
+}
+
+.spor-envato-link {
+    background: #82b440;
+    color: #fff !important;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.spor-envato-link:hover {
+    background: #74a338;
+}
+
+/* Antrenör Müsaitlik Takvimi */
+.spor-calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+    .spor-calendar-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.spor-cal-day {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.spor-cal-day-name {
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: #1e293b;
+    margin-bottom: 6px;
+}
+
+.spor-cal-slot {
+    background: #e0f2fe;
+    color: #0369a1;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 4px;
+    border-radius: 4px;
+    margin-bottom: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.spor-cal-slot:hover {
+    background: #0284c7;
+    color: #fff;
+}
+
+
+/* ==========================================================================
+   YENİ EKLENEN ÖZELLİKLER VE GELİŞMİŞ BİLEŞENLER (DEĞERLENDİRME KRİTERLERİ)
+   ========================================================================== */
+
+/* 1. ÜST BİLDİRİM ÇUBUĞU (GLOBAL TOPBAR) */
+.spor-global-topbar {
+    background: #090d14;
+    color: #cbd5e1;
+    font-size: 0.85rem;
+    padding: 8px 24px;
+    border-bottom: 1px solid #1e293b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    position: relative;
+    z-index: 9999;
+}
+
+.spor-topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: 600;
+}
+
+.spor-topbar-badge {
+    background: rgba(212, 175, 55, 0.15);
+    color: #d4af37;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.spor-topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.spor-topbar-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: all 0.2s;
+}
+
+.spor-topbar-btn.git {
+    background: #21262d;
+    color: #f0f6fc !important;
+    border: 1px solid #30363d;
+}
+.spor-topbar-btn.git:hover { background: #30363d; color: #fff !important; }
+
+.spor-topbar-btn.envato {
+    background: #2e4a1a;
+    color: #82b541 !important;
+    border: 1px solid #4d7a27;
+}
+.spor-topbar-btn.envato:hover { background: #4d7a27; color: #fff !important; }
+
+.spor-topbar-btn.admin {
+    background: #1e293b;
+    color: #facc15 !important;
+    border: 1px solid #334155;
+}
+.spor-topbar-btn.admin:hover { background: #0284c7; color: #fff !important; }
+
+/* 2. DİJİTAL ÜYELİK KARTI (VIP MEMBER PASS) */
+.spor-member-card-wrapper {
+    perspective: 1000px;
+    margin: 30px auto;
+    max-width: 480px;
+}
+
+.spor-digital-card {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+    border: 2px solid #eab308;
+    border-radius: 20px;
+    padding: 28px;
+    color: #fff;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5), inset 0 0 20px rgba(234, 179, 8, 0.15);
+    position: relative;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.spor-digital-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(234, 179, 8, 0.08) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+.spor-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 22px;
+}
+
+.spor-card-club-name {
+    font-size: 1.15rem;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.spor-card-vip-badge {
+    background: linear-gradient(135deg, #eab308, #ca8a04);
+    color: #000;
+    font-weight: 900;
+    font-size: 0.75rem;
+    padding: 3px 10px;
+    border-radius: 6px;
+    letter-spacing: 1px;
+}
+
+.spor-chip-icon {
+    width: 45px;
+    height: 35px;
+    background: linear-gradient(135deg, #d4af37, #aa771c);
+    border-radius: 6px;
+    border: 1px solid #ffd700;
+    display: inline-block;
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.spor-card-holder-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 20px;
+}
+
+.spor-card-label {
+    font-size: 0.7rem;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.spor-card-holder-name {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #f8fafc;
+    margin-top: 2px;
+}
+
+.spor-card-number {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    color: #facc15;
+    font-weight: bold;
+}
+
+.spor-card-barcode-wrap {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px dashed rgba(255,255,255,0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* 3. CANLI ÜYELİK SORGULAMA KUTUSU */
+.spor-status-checker-card {
+    background: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 16px;
+    padding: 28px;
+    margin: 35px auto;
+    max-width: 750px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.spor-status-checker-form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.spor-status-checker-input {
+    flex: 1;
+    min-width: 250px;
+    background: #090d14;
+    border: 1px solid #374151;
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.spor-status-checker-input:focus {
+    outline: none;
+    border-color: #d4af37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55,0.2);
+}
+
+.spor-status-result-box {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    display: none;
+}
+
+/* 4. CANLI SAHA MÜSAİTLİK ÇİZELGESİ (HOURLY TIMETABLE) */
+.spor-court-grid-wrap {
+    background: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 30px;
+    overflow-x: auto;
+}
+
+.spor-court-timetable {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 6px;
+    min-width: 750px;
+    font-size: 0.85rem;
+}
+
+.spor-court-timetable th {
+    background: #1f2937;
+    color: #f8fafc;
+    padding: 10px;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: 700;
+}
+
+.spor-court-timetable td {
+    padding: 8px;
+    text-align: center;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.spor-slot-free {
+    background: #064e3b;
+    color: #6ee7b7;
+    border: 1px solid #059669;
+    cursor: pointer;
+    font-weight: 600;
+}
+.spor-slot-free:hover {
+    background: #059669;
+    color: #fff;
+    transform: scale(1.02);
+}
+
+.spor-slot-busy {
+    background: #7f1d1d;
+    color: #fca5a5;
+    border: 1px solid #991b1b;
+    cursor: not-allowed;
+    font-weight: 600;
+}
+
+.spor-slot-training {
+    background: #78350f;
+    color: #fde047;
+    border: 1px solid #b45309;
+    cursor: not-allowed;
+    font-weight: 600;
+}
+
+/* 5. FİT KAFE & PROTEİN BAR MENÜ KARTLARI */
+.spor-menu-tabs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.spor-menu-tab-btn {
+    background: #182230;
+    color: #94a3b8;
+    border: 1px solid #2a374a;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.spor-menu-tab-btn.active, .spor-menu-tab-btn:hover {
+    background: #d4af37;
+    color: #fff;
+    border-color: #d4af37;
+}
+
+.spor-menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.spor-menu-item {
+    background: #121822;
+    border: 1px solid #232d3d;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.spor-menu-item:hover {
+    transform: translateY(-2px);
+    border-color: #d4af37;
+}
+
+.spor-menu-item-info h5 {
+    margin: 0 0 4px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.spor-menu-item-info p {
+    margin: 0;
+    font-size: 0.78rem;
+    color: #94a3b8;
+}
+
+.spor-menu-item-price {
+    text-align: right;
+    min-width: 80px;
+}
+
+.spor-menu-price-tag {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #10b981;
+}
+
+.spor-menu-macro {
+    font-size: 0.7rem;
+    color: #cbd5e1;
+    background: #1f2937;
+    padding: 2px 6px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-top: 3px;
+}
+
+/* 6. EĞİTİM DETAYLARI, KAPSAMI VE MÜFREDATI KARTLARI */
+.spor-curriculum-card {
+    background: #121822;
+    border: 1px solid #232d3d;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: all 0.2s;
+}
+
+.spor-curriculum-card:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.spor-curriculum-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.spor-curriculum-title {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #fff;
+    margin: 0;
+}
+
+.spor-curriculum-badge {
+    background: rgba(59, 130, 246, 0.2);
+    color: #eab308;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.spor-curriculum-details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px;
+    font-size: 0.85rem;
+}
+
+.spor-curriculum-box {
+    background: #090d14;
+    border: 1px solid #1f2937;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.spor-curriculum-box strong {
+    color: #facc15;
+    display: block;
+    margin-bottom: 4px;
+}
+
+/* 7. GENEL MODAL PENCERELERİ (SERTİFİKALAR, SÖZLEŞME, WCAG) */
+.spor-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(5px);
+    z-index: 999999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.spor-modal-overlay.active {
+    display: flex;
+}
+
+.spor-modal-window {
+    background: #111827;
+    border: 2px solid #374151;
+    border-radius: 18px;
+    max-width: 680px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 30px;
+    color: #e5e7eb;
+    position: relative;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.6);
+}
+
+.spor-modal-close {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    background: #1f2937;
+    color: #94a3b8;
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.spor-modal-close:hover {
+    background: #ef4444;
+    color: #fff;
+}
+
+.spor-certificate-card {
+    background: #090d14;
+    border: 2px solid #eab308;
+    border-radius: 14px;
+    padding: 24px;
+    margin-top: 15px;
+    text-align: center;
+    position: relative;
+}
+
+.spor-cert-seal {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 12px;
+    background: radial-gradient(circle, #eab308 0%, #ca8a04 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    font-size: 2rem;
+    box-shadow: 0 4px 15px rgba(234, 179, 8, 0.4);
+}
+
+/* 8. ERİŞİLEBİLİRLİK: OKUMA CETVELİ VE BÜYÜK İMLEÇ */
+#sporReadingRuler {
+    position: fixed;
+    left: 0;
+    width: 100%;
+    height: 28px;
+    background: rgba(254, 240, 138, 0.28);
+    border-top: 2px solid #facc15;
+    border-bottom: 2px solid #facc15;
+    pointer-events: none;
+    z-index: 999998;
+    display: none;
+    box-shadow: 0 0 15px rgba(250, 204, 21, 0.4);
+}
+
+body.spor-ruler-active #sporReadingRuler {
+    display: block;
+}
+
+body.spor-large-cursor, body.spor-large-cursor * {
+    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'><path fill='%23ff5722' stroke='%23ffffff' stroke-width='2' d='M0,0 L0,28 L7,22 L14,34 L18,32 L11,20 L21,20 Z'/></svg>"), auto !important;
+}
+
+body.spor-stop-animations, body.spor-stop-animations * {
+    animation: none !important;
+    transition: none !important;
+}
+
+body.spor-text-spaced, body.spor-text-spaced p, body.spor-text-spaced li, body.spor-text-spaced span {
+    letter-spacing: 0.08em !important;
+    word-spacing: 0.12em !important;
+    line-height: 1.9 !important;
+}
+
+/* 9. GLOBAL FOOTER */
+.spor-global-footer {
+    background: #090d14;
+    border-top: 2px solid #1e293b;
+    color: #94a3b8;
+    padding: 45px 30px 25px;
+    margin-top: 60px;
+    font-size: 0.9rem;
+}
+
+.spor-footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.spor-footer-col h4 {
+    color: #f8fafc;
+    font-size: 1.1rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+    border-left: 3px solid #d4af37;
+    padding-left: 10px;
+}
+
+.spor-footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.spor-footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.spor-footer-col ul li a {
+    color: #94a3b8;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.spor-footer-col ul li a:hover {
+    color: #d4af37;
+}
+
+.spor-footer-bottom {
+    max-width: 1200px;
+    margin: 30px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid #1e293b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.8rem;
+}
+
+/* =========================================
+   ÜLKE KODU SEÇİCİ (GOOGLE STYLE PHONE)
+   ========================================= */
+.spor-phone-input-wrapper {
+    display: flex;
+    align-items: stretch;
+    background: #18202c;
+    border: 1.5px solid #2a374a;
+    border-radius: 8px;
+    overflow: visible;
+    position: relative;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.spor-phone-input-wrapper:focus-within {
+    border-color: #d4af37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.25);
+}
+
+.spor-country-selector {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 10px 10px 12px;
+    cursor: pointer;
+    border-right: 1.5px solid #2a374a;
+    user-select: none;
+    min-width: 90px;
+    white-space: nowrap;
+    background: #18202c;
+    border-radius: 8px 0 0 8px;
+    transition: background 0.2s;
+}
+
+.spor-country-selector:hover {
+    background: #1e2a3a;
+}
+
+.spor-selected-flag {
+    font-size: 1.3rem;
+    line-height: 1;
+}
+
+.spor-selected-dial {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #e2e8f0;
+}
+
+.spor-caret {
+    font-size: 0.7rem;
+    color: #64748b;
+    margin-left: 2px;
+    transition: transform 0.2s;
+}
+
+.spor-country-selector.open .spor-caret {
+    transform: rotate(180deg);
+}
+
+.spor-country-dropdown {
+    display: none;
+    position: absolute;
+    top: calc(100% + 4px);
+    left: -1px;
+    width: 320px;
+    max-height: 320px;
+    background: #0f1623;
+    border: 1.5px solid #2a374a;
+    border-radius: 10px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    z-index: 999999;
+    overflow: hidden;
+    animation: sporDropdownFade 0.18s ease;
+}
+
+@keyframes sporDropdownFade {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.spor-country-selector.open .spor-country-dropdown {
+    display: block;
+}
+
+.spor-country-search {
+    padding: 10px 12px;
+    border-bottom: 1px solid #1e2a3a;
+    position: sticky;
+    top: 0;
+    background: #0f1623;
+    z-index: 1;
+}
+
+.spor-country-search input {
+    width: 100%;
+    background: #18202c;
+    border: 1.5px solid #2a374a;
+    border-radius: 6px;
+    padding: 8px 12px;
+    color: #e2e8f0;
+    font-size: 0.88rem;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.spor-country-search input::placeholder {
+    color: #475569;
+}
+
+.spor-country-search input:focus {
+    border-color: #d4af37;
+}
+
+.spor-country-list {
+    overflow-y: auto;
+    max-height: 255px;
+    padding: 6px 0;
+}
+
+.spor-country-list::-webkit-scrollbar {
+    width: 5px;
+}
+
+.spor-country-list::-webkit-scrollbar-track {
+    background: #0f1623;
+}
+
+.spor-country-list::-webkit-scrollbar-thumb {
+    background: #2a374a;
+    border-radius: 10px;
+}
+
+.spor-country-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 14px;
+    cursor: pointer;
+    transition: background 0.15s;
+    font-size: 0.88rem;
+    color: #cbd5e1;
+}
+
+.spor-country-item:hover,
+.spor-country-item.selected {
+    background: #1a2535;
+    color: #fff;
+}
+
+.spor-country-item.selected {
+    border-left: 3px solid #d4af37;
+}
+
+.spor-country-item .spor-ci-flag {
+    font-size: 1.25rem;
+    min-width: 1.5rem;
+    text-align: center;
+}
+
+.spor-country-item .spor-ci-name {
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.spor-country-item .spor-ci-code {
+    color: #64748b;
+    font-weight: 600;
+    font-size: 0.82rem;
+}
+
+.spor-phone-number-input {
+    flex: 1;
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+    padding: 12px 14px !important;
+    color: #ffffff !important;
+    font-size: 0.95rem;
+    min-width: 0;
+    box-shadow: none !important;
+}
+
+.spor-phone-number-input::placeholder {
+    color: #475569;
+}
+
+/* ============================================================
+   3D SPOR KOMPLEKSİ MODELİ & HOVER ZOOM STİLLERİ
+   ============================================================ */
+.spor-3d-card {
+    background: linear-gradient(145deg, #0d131c 0%, #070a0f 100%);
+    border: 1.5px solid #1e293b;
+    border-radius: 24px;
+    padding: 30px;
+    margin: 40px 0;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 30px rgba(212, 175, 55, 0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.spor-3d-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.spor-3d-canvas-wrapper {
+    position: relative;
+    width: 100%;
+    height: 540px;
+    background: #0c1118;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #1e293b;
+    box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.8);
+    cursor: grab;
+}
+
+.spor-3d-canvas-wrapper:active {
+    cursor: grabbing;
+}
+
+.spor-3d-canvas-wrapper canvas {
+    width: 100% !important;
+    height: 100% !important;
+    display: block;
+}
+
+.spor-3d-badge-overlay {
+    position: absolute;
+    top: 18px;
+    left: 20px;
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px solid #334155;
+    color: #cbd5e1;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    backdrop-filter: blur(8px);
+    transition: all 0.3s ease;
+    z-index: 5;
+    pointer-events: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.spor-3d-hint-overlay {
+    position: absolute;
+    bottom: 18px;
+    right: 20px;
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid #232d3d;
+    color: #94a3b8;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    backdrop-filter: blur(6px);
+    pointer-events: none;
+    z-index: 5;
+}
+
+.spor-3d-preset-bar {
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    background: rgba(15, 23, 42, 0.88);
+    padding: 6px 10px;
+    border-radius: 40px;
+    border: 1px solid #334155;
+    backdrop-filter: blur(10px);
+    z-index: 6;
+    max-width: 95%;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.spor-3d-preset-btn {
+    background: transparent;
+    border: 1px solid transparent;
+    color: #cbd5e1;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.spor-3d-preset-btn:hover {
+    background: rgba(212, 175, 55, 0.2);
+    color: #ff9e80;
+    border-color: rgba(212, 175, 55, 0.4);
+}
+
+.spor-3d-preset-btn.active {
+    background: #d4af37;
+    color: #ffffff;
+    box-shadow: 0 2px 10px rgba(212, 175, 55, 0.5);
+}
+
+/* ============================================================
+   FIRST-PERSON KARAKTER VE TUR ARAYÜZÜ (HUD) STİLLERİ
+   ============================================================ */
+.spor-fp-hud {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    z-index: 10;
+    transition: opacity 0.3s ease;
+}
+
+.spor-fp-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    pointer-events: auto;
+}
+
+.spor-fp-badge {
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid #d4af37;
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 20px rgba(212, 175, 55, 0.35);
+    backdrop-filter: blur(10px);
+}
+
+.spor-fp-pulse {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #d4af37;
+    box-shadow: 0 0 10px #d4af37;
+    animation: sporFpBlink 1.4s infinite;
+}
+
+@keyframes sporFpBlink {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.3; transform: scale(0.8); }
+}
+
+.spor-fp-controls-top {
+    display: flex;
+    gap: 8px;
+}
+
+.spor-fp-btn-sm {
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px solid #334155;
+    color: #cbd5e1;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: all 0.2s ease;
+}
+
+.spor-fp-btn-sm:hover {
+    background: rgba(212, 175, 55, 0.2);
+    border-color: #d4af37;
+    color: #fff;
+}
+
+.spor-fp-exit-btn {
+    background: rgba(220, 38, 38, 0.85);
+    border-color: #ef4444;
+    color: #fff;
+}
+
+.spor-fp-exit-btn:hover {
+    background: #dc2626;
+}
+
+/* Nişangah Noktası (Center Crosshair) */
+.spor-fp-crosshair {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(0, 0, 0, 0.4);
+    box-shadow: 0 0 6px rgba(212, 175, 55, 0.8);
+    pointer-events: none;
+    transition: opacity 0.2s;
+}
+
+/* Alt Oda Tanıtım ve Kontrol Kartı */
+.spor-fp-bottom-card {
+    background: rgba(15, 23, 42, 0.94);
+    border: 1.5px solid #1e293b;
+    border-radius: 18px;
+    padding: 16px 24px;
+    max-width: 680px;
+    margin: 0 auto;
+    width: 100%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 25px rgba(212, 175, 55, 0.25);
+    backdrop-filter: blur(12px);
+    pointer-events: auto;
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.spor-fp-room-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.spor-fp-room-header h4 {
+    margin: 0;
+    color: #fff;
+    font-size: 1.15rem;
+    font-weight: 800;
+}
+
+.spor-fp-step-counter {
+    background: rgba(212, 175, 55, 0.2);
+    color: #ff9e80;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.spor-fp-bottom-card p {
+    color: #cbd5e1;
+    font-size: 0.88rem;
+    line-height: 1.45;
+    margin: 0 0 12px 0;
+}
+
+.spor-fp-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.spor-fp-action-btn {
+    background: #1e293b;
+    border: 1px solid #334155;
+    color: #f1f5f9;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.spor-fp-action-btn:hover {
+    background: #d4af37;
+    border-color: #d4af37;
+    color: #fff;
+}
+
+.spor-fp-action-btn.active {
+    background: #d4af37;
+    border-color: #d4af37;
+    color: #fff;
+}
+
+.spor-fp-keys-hint {
+    margin-top: 10px;
+    font-size: 0.8rem;
+    color: #94a3b8;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 6px 12px;
+    border-radius: 8px;
+    border-left: 3px solid #d4af37;
+}
+
+.spor-3d-fp-tour-btn {
+    background: linear-gradient(135deg, #d4af37 0%, #b48811 100%) !important;
+    color: #ffffff !important;
+    border: 1px solid #eab308 !important;
+    font-weight: 800 !important;
+    box-shadow: 0 0 16px rgba(212, 175, 55, 0.6) !important;
+    animation: sporPulseGlow 2.5s infinite;
+}
+
+@keyframes sporPulseGlow {
+    0%, 100% { box-shadow: 0 0 14px rgba(212, 175, 55, 0.5); }
+    50% { box-shadow: 0 0 25px rgba(212, 175, 55, 0.9); }
+}
+
+/* ============================================================
+   PLAYSTATION & DOOM RETRO GAMING MODAL STİLLERİ
+   ============================================================ */
+.spor-ps-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    transition: opacity 0.3s ease;
+}
+
+.spor-ps-modal-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(4, 7, 12, 0.88);
+}
+
+.spor-ps-modal-dialog {
+    position: relative;
+    z-index: 2;
+    width: 94%;
+    max-width: 920px;
+    margin: 0 auto;
+    animation: sporPsModalIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes sporPsModalIn {
+    from { opacity: 0; transform: scale(0.92) translateY(20px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.spor-ps-tv-frame {
+    background: linear-gradient(145deg, #18202c 0%, #0d131a 100%);
+    border: 3px solid #d4af37;
+    border-radius: 20px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.9), 0 0 40px rgba(212, 175, 55, 0.3);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.spor-ps-tv-header {
+    background: #090e15;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #233144;
+    gap: 12px;
+}
+
+.spor-ps-logo {
+    display: flex;
+    align-items: center;
+    color: #f8fafc;
+    font-size: 0.95rem;
+    font-weight: 800;
+}
+
+.spor-ps-icon {
+    font-size: 1.25rem;
+    margin-right: 8px;
+}
+
+.spor-ps-tv-title {
+    color: #d4af37;
+    font-size: 0.95rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+}
+
+.spor-ps-tv-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.spor-ps-ctrl-btn {
+    background: #1e293b;
+    border: 1px solid #334155;
+    color: #cbd5e1;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.spor-ps-ctrl-btn:hover {
+    background: #d4af37;
+    border-color: #d4af37;
+    color: #fff;
+}
+
+.spor-ps-close-btn {
+    background: #dc2626;
+    border: none;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 800;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.spor-ps-close-btn:hover {
+    background: #ef4444;
+    transform: scale(1.08);
+}
+
+.spor-ps-screen-wrapper {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    background: #000000;
+    overflow: hidden;
+}
+
+.spor-ps-screen-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+.spor-ps-screen-wrapper canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.spor-ps-tv-footer {
+    background: #090e15;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid #233144;
+    font-size: 0.8rem;
+    color: #94a3b8;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.spor-ps-power-led {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    color: #facc15;
+    font-size: 0.75rem;
+}
+
+.ps-led-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #facc15;
+    box-shadow: 0 0 10px #facc15;
+    animation: psLedPulse 2s infinite;
+}
+
+@keyframes psLedPulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+}
+
+.spor-ps-key-guide {
+    color: #cbd5e1;
+    font-size: 0.82rem;
+}
+
+.spor-ps-key-guide strong {
+    color: #d4af37;
+}
+
+.spor-ps-gamepad-badge {
+    background: rgba(56, 189, 248, 0.15);
+    color: #facc15;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.spor-3d-ps-btn {
+    background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%) !important;
+    color: #ffffff !important;
+    border-color: #facc15 !important;
+    font-weight: 800 !important;
+    box-shadow: 0 0 12px rgba(2, 132, 199, 0.5) !important;
+}
+
+@media (max-width: 768px) {
+    .spor-ps-screen-wrapper {
+        height: 320px;
+    }
+    .spor-ps-tv-title {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .spor-3d-canvas-wrapper {
+        height: 380px;
+    }
+    .spor-3d-preset-bar {
+        position: static;
+        transform: none;
+        margin-top: 15px;
+        border-radius: 12px;
+    }
+    .spor-3d-badge-overlay {
+        font-size: 0.75rem;
+        top: 10px;
+        left: 10px;
+        padding: 5px 10px;
+    }
+    .spor-3d-hint-overlay {
+        display: none;
+    }
+}
+
+/* =========================================
+   TEMA UYUMLU BAŞLIK, FARKLILIK VE BMI ALANI (KOYU MOD)
+   ========================================= */
+.spor-sub-title,
+.spor-form-card h3 {
+    color: #ffffff !important;
+}
+
+.spor-filter-label {
+    color: #cbd5e1;
+}
+
+.spor-mini-trainer-name {
+    color: #ffffff;
+}
+
+.spor-inner-booking-box {
+    background: #121822;
+    border: 1px solid #2a374a;
+}
+
+.spor-inner-booking-box h4 {
+    color: #ffffff !important;
+}
+
+#farklilik-section {
+    background: linear-gradient(135deg, #111827 0%, #0f172a 100%);
+    border: 2px solid #d4af37;
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.16);
+}
+
+#farklilik-section .spor-section-title {
+    color: #ffffff !important;
+}
+
+#farklilik-section .spor-lead {
+    color: #cbd5e1 !important;
+}
+
+.spor-farklilik-btn {
+    border-color: #d4af37 !important;
+    color: #fde68a !important;
+    background: rgba(212, 175, 55, 0.1);
+    font-size: 0.9rem;
+}
+
+.spor-farklilik-btn:hover {
+    background: #d4af37 !important;
+    color: #0f172a !important;
+}
+
+/* Vücut Kitle İndeksi (BMI) Hesaplayıcı (Koyu Mod Varsayılan) */
+.spor-bmi-result-box {
+    background: #0d1219;
+    border: 1px solid #2a374a;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.spor-bmi-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.spor-bmi-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #94a3b8;
+    margin-bottom: 4px;
+}
+
+.spor-bmi-score {
+    font-size: 2.6rem;
+    font-weight: 900;
+    line-height: 1;
+    color: #10b981;
+}
+
+.spor-bmi-badge {
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.spor-bmi-scale-wrap {
+    position: relative;
+    margin: 18px 0 20px;
+}
+
+.spor-bmi-scale-bar {
+    display: flex;
+    height: 10px;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.spor-bmi-marker {
+    position: absolute;
+    top: -4px;
+    width: 6px;
+    height: 18px;
+    background: #ffffff;
+    border: 2px solid #0f172a;
+    border-radius: 4px;
+    transform: translateX(-50%);
+    transition: left 0.35s ease;
+}
+
+.spor-bmi-scale-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.72rem;
+    color: #94a3b8;
+    margin-top: 6px;
+    font-weight: 600;
+}
+
+.spor-bmi-ideal-box {
+    background: #121822;
+    border: 1px solid #232d3d;
+    border-radius: 12px;
+    padding: 14px 16px;
+}
+
+.spor-bmi-ideal-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    color: #cbd5e1;
+    margin-bottom: 8px;
+}
+
+.spor-bmi-ideal-row strong {
+    color: #ffffff;
+    font-weight: 800;
+}
+
+.spor-bmi-advice {
+    margin: 0;
+    font-size: 0.84rem;
+    line-height: 1.5;
+    color: #94a3b8;
+}
